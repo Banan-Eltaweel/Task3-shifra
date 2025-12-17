@@ -1,0 +1,245 @@
+.navbar {
+    background: #ffffff;
+}
+
+.hero-image {
+    width: 100%;
+    height: 593px;
+    overflow: hidden;
+}
+.hero-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-bottom-right-radius: 24px;
+    border-bottom-left-radius: 24px;
+}
+.hero-content-section {
+    background: #f8fbff;
+    padding: 50px 0 40px;
+}
+.hero-content {
+    max-width: 900px;
+    margin: auto;
+    padding: 0 20px;
+}
+.hero-content h1 {
+    font-weight: 500;
+    font-size: 48px;
+    line-height: 120%;
+    letter-spacing: -1.1%;
+    color: #001B4A;
+    margin: 0;
+}
+.search-btn {
+    font-weight: 400;
+    font-size: 16px;
+    color: #FFFFFF;
+    width: 262px;
+    height: 56px;
+    background: #001B4A;
+    border: none;
+    border-radius: 40px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    margin: 0 auto;
+    cursor: pointer;
+}
+
+.categories {
+    padding: 70px;
+}
+.all-categories {
+    font-weight: 400;
+    font-size: 16px;
+    text-align: center;
+    color: #001B4A;
+}
+.categories-list {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+    text-align: center;
+}
+.categories-list label {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    cursor: pointer;
+}
+.categories-list input[type="checkbox"] {
+    width: 16px;
+    height: 16px;
+    border-radius: 2px;
+    background: #D9D9D9;
+    border: 1px solid #ACACAC;
+    appearance: none;
+    position: relative;
+}
+.categories-list input[type="checkbox"]:checked::after {
+    content: '';
+    position: absolute;
+    top: 2px;
+    left: 5px;
+    width: 4px;
+    height: 8px;
+    border: solid #001B4A;
+    border-width: 0 2px 2px 0;
+    transform: rotate(45deg);
+}
+.categories h2 {
+    font-weight: 500;
+    font-size: 48px;
+    color: #001B4A;
+    padding: 8px 16px;
+    display: inline-block;
+    border-radius: 8px;
+}
+
+.course-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 24px;
+    max-width: 100%;
+    margin: 0 auto 45px;
+}
+.course-card {
+    background: #ffffff;
+    border-radius: 16px;
+    overflow: hidden;
+    box-shadow: 0px 10px 25px rgba(0,0,0,0.07);
+    transition: all 0.3s ease;
+    position: relative;
+}
+.course-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0px 18px 40px rgba(0,0,0,0.12);
+}
+.top-image img {
+    width: 100%;
+    height: 170px;
+    object-fit: cover;
+    display: block;
+}
+.instructor-image-small {
+    position: absolute;
+    width: 56px;
+    height: 65px;
+    top: 120px;
+    left: 9px;
+    border-radius: 50%;
+    background: white;
+    overflow: hidden;
+}
+.instructor-image-small img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 50%;
+}
+.course-body {
+    padding: 16px 18px 18px;
+}
+.course-body h3 {
+    font-weight: 500;
+    font-size: 24px;
+    line-height: 120%;
+    letter-spacing: -1.1%;
+    color: #001B4A;
+    margin: 0;
+    padding-bottom: 12px;
+}
+.details {
+    display: flex;
+    gap: 18px;
+    margin-bottom: 10px;
+}
+.details span {
+    font-weight: 500;
+    font-size: 12px;
+    color: #515151;
+}
+.rating {
+    color: #fbbf24;
+    font-size: 14px;
+    margin-bottom: 8px;
+}
+.price {
+    font-weight: 500;
+    font-size: 18px;
+    color: #FF0000;
+}
+
+/* Mobile */
+@media (max-width: 768px) {
+
+  .hero-image {
+    height: 320px;
+  }
+
+  .hero-image img {
+    border-bottom-right-radius: 16px;
+    border-bottom-left-radius: 16px;
+  }
+
+  .hero-content h1 {
+    font-size: 32px;
+    text-align: center;
+  }
+
+  .search-btn {
+    width: 100%;
+    max-width: 260px;
+  }
+
+  .categories {
+    padding: 40px 20px;
+  }
+
+  .categories h2 {
+    font-size: 32px;
+    text-align: center;
+  }
+
+  .categories-list {
+    gap: 12px;
+  }
+
+  .course-grid {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+
+  .course-body h3 {
+    font-size: 20px;
+  }
+
+  .price {
+    font-size: 16px;
+  }
+}
+/* Tablet */
+
+@media (max-width: 1024px) {
+
+  .hero-image {
+    height: 450px;
+  }
+
+  .hero-content h1 {
+    font-size: 40px;
+  }
+
+  .categories h2 {
+    font-size: 40px;
+  }
+
+  .course-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+
